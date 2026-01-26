@@ -1,17 +1,19 @@
-# 🌐 ElioCosta.me — Personal Portfolio Website
+# 🌐 ElioCosta.me
 
-Welcome to **eliocosta.me**, my personal portfolio website.  
-This website represents my journey as a Web Design & Development learner.
+Personal portfolio website of **Elio Costa**.
 
-🔗 Live Website: https://eliocosta.me/
+🔗 Live: https://eliocosta.me/
 
 ---
 
 ## 📌 About
 
-This is a simple, clean, and responsive personal portfolio website built to practice modern web development and deployment using GitHub Pages with a custom domain and SSL.
+This is a clean and responsive personal portfolio website created to practice modern web development and deployment using GitHub Pages with a custom domain and SSL.
 
-The purpose of this project is to:
+---
+
+## 🎯 Purpose
+
 - Practice HTML, CSS, and Bootstrap
 - Learn GitHub Pages hosting
 - Use a custom domain with HTTPS
@@ -21,15 +23,42 @@ The purpose of this project is to:
 
 ## 🛠️ Technologies Used
 
-- HTML5  
-- CSS3  
-- Bootstrap 5  
-- GitHub Pages  
-- Custom Domain (Namecheap)  
+- HTML5
+- CSS3
+- Bootstrap 5
+- GitHub Pages
+- Custom Domain (Namecheap)
 - SSL Certificate (Let’s Encrypt)
+
+---
+
+## 🚀 Features
+
+- Fully responsive design
+- Clean and minimal layout
+- Fast-loading static website
+- Secure HTTPS enabled
 
 ---
 
 ## 📂 Project Structure
 
+├── index.html
+├── assets/
+│ ├── images/
+│ ├── css/
+│ └── js/
+└── README.md
+---
 
+## 👤 Author
+
+**Elio Costa**  
+Web Design & Development Learner  
+Bangladesh
+
+---
+
+## 📄 License
+
+This project is open-source and created for learning and personal use.
