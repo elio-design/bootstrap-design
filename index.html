@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>eliocosta</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon"/>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -136,9 +136,9 @@
         </div>
       </section>
       <!-- carousel ends here -->
-      <!-- card section starts here -->
+      <!-- EMPLOYEE SECTION starts here -->
       <section class="card_section">
-        <h2 style="text-align: center">Employee Section</h2>
+        <h2 class="text-center mb-4">Employee Section</h2>
         <div class="container">
           <div class="row">
             <div class="col cols cols-md-4 cols-lg-3">
@@ -150,7 +150,9 @@
                     Some quick example text to build on the card title and make
                     up the bulk of the card’s content.
                   </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary">Know more</a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -163,7 +165,9 @@
                     Some quick example text to build on the card title and make
                     up the bulk of the card’s content.
                   </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary">Know more</a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -176,7 +180,9 @@
                     Some quick example text to build on the card title and make
                     up the bulk of the card’s content.
                   </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary">Know more</a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -189,7 +195,9 @@
                     Some quick example text to build on the card title and make
                     up the bulk of the card’s content.
                   </p>
-                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                  <div class="text-end">
+                    <a href="#" class="btn btn-primary">Know more</a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -258,7 +266,7 @@
         <h2 style="text-align: center">Product Section</h2>
         <div class="container">
           <div class="row">
-            <div class="col cols cols-md-4 cols-lg-3">
+            <div class="col cols cols-md-4 cols-lg-3 g-5">
               <div class="card">
                 <img
                   src="assets/images/product.jpg"
@@ -277,7 +285,7 @@
                 </div>
               </div>
             </div>
-            <div class="col cols cols-md-4 cols-lg-3">
+            <div class="col cols cols-md-4 cols-lg-3 g-5">
               <div class="card">
                 <img
                   src="assets/images/product.jpg"
@@ -296,7 +304,7 @@
                 </div>
               </div>
             </div>
-            <div class="col cols cols-md-4 cols-lg-3">
+            <div class="col cols cols-md-4 cols-lg-3 g-5">
               <div class="card">
                 <img
                   src="assets/images/product.jpg"
@@ -319,13 +327,23 @@
         </div>
       </section>
       <!-- product section ends here -->
+      <!-- ===BREADCRUMB SECTION=== -->
+      <section class="bread">
+        <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="#">Home</a></li>
+          <li class="breadcrumb-item"><a href="#">Contact</a></li>
+          <li class="breadcrumb-item active" aria-current="page">About</li>
+        </ol>
+      </nav>
+      </section>
       <!-- === FAQ SECTION === -->
       <section class="my-5">
         <h2 class="text-center my-2">FAQ SECTION</h2>
         <div class="container">
           <div class="row">
             <div class="col-md-6">
-              <div class="accordion accordion-flush" id="accordionFlushExample">
+              <div class="accordion accordion-flush" id="accordionFlushLeft">
                 <div class="accordion-item">
                   <h2 class="accordion-header">
                     <button
@@ -342,7 +360,7 @@
                   <div
                     id="flush-collapseOne"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushLeft"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -367,7 +385,7 @@
                   <div
                     id="flush-collapseTwo"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushLeft"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -393,7 +411,7 @@
                   <div
                     id="flush-collapseThree"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushLeft"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -409,7 +427,7 @@
               </div>
             </div>
             <div class="col-md-6">
-              <div class="accordion accordion-flush" id="accordionFlushExample">
+              <div class="accordion accordion-flush" id="accordionFlushRight">
                 <div class="accordion-item">
                   <h2 class="accordion-header">
                     <button
@@ -426,7 +444,7 @@
                   <div
                     id="flush-collapseFour"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushRight"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -451,7 +469,7 @@
                   <div
                     id="flush-collapseFive"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushRight"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -477,7 +495,7 @@
                   <div
                     id="flush-collapseSix"
                     class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample"
+                    data-bs-parent="#accordionFlushRight"
                   >
                     <div class="accordion-body">
                       Placeholder content for this accordion, which is intended
@@ -496,6 +514,13 @@
         </div>
       </section>
     </main>
+<footer class="bg-dark text-white py-2">
+  <div class="container">
+    <h5>All rights reserved</h5>
+    <p>This webstie is developed using bootstrap html and css copyright @2026</p>
+  </div>
+</footer>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
