@@ -262,7 +262,7 @@
         </div>
       </div>
       <!-- product section starts here -->
-      <section class="card_section mb-3">
+      <section class="card_section mb-5">
         <h2 style="text-align: center">Product Section</h2>
         <div class="container">
           <div class="row">
@@ -327,15 +327,100 @@
         </div>
       </section>
       <!-- product section ends here -->
+      <!-- ===FORMS SECTION STARTS=== -->
+      <section class="mx-5 my-5">
+        <h2 class="text-center my-5">Fill Up The Form</h2>
+        <form class="row g-3 needs-validation mx-auto" style="max-width: 1100px;">
+          <div class="col-md-4 position-relative">
+            <label for="validationTooltip01" class="form-label"
+              >First name</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="validationTooltip01"
+              value="Mark"
+              required
+            />
+            <div class="valid-tooltip">Looks good!</div>
+          </div>
+          <div class="col-md-4 position-relative">
+            <label for="validationTooltip02" class="form-label"
+              >Last name</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="validationTooltip02"
+              value="Otto"
+              required
+            />
+            <div class="valid-tooltip">Looks good!</div>
+          </div>
+          <div class="col-md-4 position-relative">
+            <label for="validationTooltipUsername" class="form-label"
+              >Username</label
+            >
+            <div class="input-group has-validation">
+              <span
+                class="input-group-text"
+                id="validationTooltipUsernamePrepend"
+                >@</span
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="validationTooltipUsername"
+                aria-describedby="validationTooltipUsernamePrepend"
+                required
+              />
+              <div class="invalid-tooltip">
+                Please choose a unique and valid username.
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 position-relative">
+            <label for="validationTooltip03" class="form-label">City</label>
+            <input
+              type="text"
+              class="form-control"
+              id="validationTooltip03"
+              required
+            />
+            <div class="invalid-tooltip">Please provide a valid city.</div>
+          </div>
+          <div class="col-md-3 position-relative">
+            <label for="validationTooltip04" class="form-label">State</label>
+            <select class="form-select" id="validationTooltip04" required>
+              <option selected disabled value="">Choose...</option>
+              <option>...</option>
+            </select>
+            <div class="invalid-tooltip">Please select a valid state.</div>
+          </div>
+          <div class="col-md-3 position-relative">
+            <label for="validationTooltip05" class="form-label">Zip</label>
+            <input
+              type="text"
+              class="form-control"
+              id="validationTooltip05"
+              required
+            />
+            <div class="invalid-tooltip">Please provide a valid zip.</div>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Submit form</button>
+          </div>
+        </form>
+      </section>
       <!-- ===BREADCRUMB SECTION=== -->
       <section class="bread">
         <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="#">Home</a></li>
-          <li class="breadcrumb-item"><a href="#">Contact</a></li>
-          <li class="breadcrumb-item active" aria-current="page">About</li>
-        </ol>
-      </nav>
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Contact</a></li>
+            <li class="breadcrumb-item active" aria-current="page">About</li>
+          </ol>
+        </nav>
       </section>
       <!-- === FAQ SECTION === -->
       <section class="my-5">
@@ -514,12 +599,14 @@
         </div>
       </section>
     </main>
-<footer class="bg-dark text-white py-2">
-  <div class="container">
-    <h5>All rights reserved</h5>
-    <p>This webstie is developed using bootstrap html and css copyright @2026</p>
-  </div>
-</footer>
+    <footer class="bg-dark text-white py-2">
+      <div class="container">
+        <h5>All rights reserved</h5>
+        <p>
+          This webstie is developed using bootstrap html and css copyright @2026
+        </p>
+      </div>
+    </footer>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
